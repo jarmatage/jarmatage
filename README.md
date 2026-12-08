@@ -1,9 +1,7 @@
 - 👋 Hi, my name is Joaquin Armatage (@jarmatage).
-- 👀 I’m interested in logic design and enjoy doing RTL projects that I test out on FPGA.
-- 🐍 I also know some basic machine learning methodologies and dabble with Python projects using packages like PyTorch. 
-- 🌱 I'm trying to get better with Python and C (the latter being useful for OS design and instruction set architecture)
-- 💞️ If there is a kaggle competition or any other project you would like to collaborate on, shoot me an email!
-- 📫 You can reach me personally at j.armatage12@gmail.com.
+- 👀 I am interested in electronic design automation (EDA) in automatic place and route (APR) tools.
+- 🐍 I am experienced with Python, Tcl, Rust, and C++.
+- 📫 You can reach me professionally on [LinkedIn](https://www.linkedin.com/in/joaquin-armatage).
 
 <!---
 jarmatage/jarmatage is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
